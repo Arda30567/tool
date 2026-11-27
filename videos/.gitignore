@@ -1,0 +1,4 @@
+renders/
+**/renders/
+**/.hyperframes/
+node_modules/
