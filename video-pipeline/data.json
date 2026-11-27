@@ -1,0 +1,58 @@
+{
+  "title": "Dünyanın En Kalabalık 5 Ülkesi",
+  "eyebrow": "BM VERİLERİ • 2024",
+  "source": "Kaynak: BM Dünya Nüfus Beklentileri 2024",
+  "unit": { "suffix": " milyon", "decimals": 1, "locale": "tr-TR" },
+
+  "tts": {
+    "provider": "auto",
+    "voice": {
+      "edge": "tr-TR-AhmetNeural",
+      "espeak": "tr",
+      "say": "Yelda"
+    },
+    "rate": 1.0
+  },
+
+  "items": [
+    { "id": "IN", "label": "Hindistan",  "value": 1450.9, "tag": "IN" },
+    { "id": "CN", "label": "Çin",        "value": 1419.3, "tag": "CN" },
+    { "id": "US", "label": "ABD",        "value": 345.4,  "tag": "US" },
+    { "id": "ID", "label": "Endonezya",  "value": 283.5,  "tag": "ID" },
+    { "id": "PK", "label": "Pakistan",   "value": 251.3,  "tag": "PK" }
+  ],
+
+  "scenes": [
+    {
+      "headline": "8,2 milyar",
+      "caption": "2024'te dünya nüfusu",
+      "narration": "2024 yılında dünya nüfusu yaklaşık 8 milyar 160 milyona ulaştı. Peki bu insanların büyük kısmı hangi ülkelerde yaşıyor?"
+    },
+    {
+      "reveal": "PK",
+      "narration": "Beşinci sırada 251 milyon kişiyle Pakistan var. Nüfusu hâlâ hızla büyüyor."
+    },
+    {
+      "reveal": "ID",
+      "narration": "Dördüncü sırada 283 milyonu aşan nüfusuyla Endonezya geliyor."
+    },
+    {
+      "reveal": "US",
+      "narration": "Üçüncü sırada 345 milyon kişiyle Amerika Birleşik Devletleri yer alıyor."
+    },
+    {
+      "reveal": "CN",
+      "narration": "İkinci sırada Çin var. Yaklaşık 1 milyar 419 milyon kişi. Ancak nüfusu artık azalıyor."
+    },
+    {
+      "reveal": "IN",
+      "narration": "Ve zirvede Hindistan. 1 milyar 450 milyonu aşan nüfusuyla dünyanın en kalabalık ülkesi."
+    },
+    {
+      "highlight": "IN",
+      "headline": "%46",
+      "caption": "Dünya nüfusunun neredeyse yarısı bu 5 ülkede",
+      "narration": "Bu beş ülke, dünya nüfusunun yaklaşık yüzde 46'sına ev sahipliği yapıyor. Takip etmeyi unutma!"
+    }
+  ]
+}
